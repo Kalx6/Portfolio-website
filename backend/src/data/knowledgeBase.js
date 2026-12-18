@@ -236,7 +236,7 @@ export const KNOWLEDGE_BASE = [
     id: "academic-background",
     category: "education",
     content:
-      "Kalid Abdulkerim is currently a third-year Computer Science and Engineering student at Adama Science and Technology University (ASTU). His university education has provided a strong foundation in computer science, software engineering, algorithms, data structures, databases, operating systems, computer networks, and software development principles.",
+      "Kalid Abdulkerim is currently a fourth-year Computer Science and Engineering student at Adama Science and Technology University (ASTU). His university education has provided a strong foundation in computer science, software engineering, algorithms, data structures, databases, operating systems, computer networks, and software development principles.",
   },
   {
     id: "evangadi-education",
