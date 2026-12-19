@@ -28,12 +28,12 @@ function Navbar() {
           aria-label="Kalid Abdulkerim, back to top"
           className="group flex items-center gap-3 justify-self-start"
         >
-          <img src="/logo-1.png" alt="" className="w-9 h-9 rounded-md" />
+          {/* <img src="/logo-1.png" alt="" className="w-9 h-9 rounded-md" /> */}
 
           <span className="text-xl font-bold tracking-tight text-neutral-50">
             Kalid
-            <span className="font-mono text-amber-600 transition-colors duration-200 group-hover:text-amber-500">
-              .dev
+            <span className="text-amber-600 transition-colors duration-200 group-hover:text-amber-500">
+              Dev
             </span>
           </span>
         </a>
