@@ -31,7 +31,7 @@ function Navbar() {
           <img src="/logo-1.png" alt="" className="w-9 h-9 rounded-md" />
 
           <span className="text-xl font-bold tracking-tight text-neutral-50">
-            Kalma
+            Kalid
             <span className="font-mono text-amber-600 transition-colors duration-200 group-hover:text-amber-500">
               .dev
             </span>
