@@ -24,3 +24,15 @@ export const chatLimiter = rateLimit({
   standardHeaders: true,
   legacyHeaders: false,
 });
+
+export const adminLoginLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  max: 5,
+  skipSuccessfulRequests: true,
+  message: {
+    success: false,
+    message: "Too many login attempts. Please try again later.",
+  },
+  standardHeaders: true,
+  legacyHeaders: false,
+});
