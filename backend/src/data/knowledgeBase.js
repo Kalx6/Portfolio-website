@@ -7,7 +7,7 @@ export const KNOWLEDGE_BASE = [
     id: "bio-overview",
     category: "about",
     content:
-      "Kalid Abdulkerim is a Full Stack Web Developer and a third-year Computer Science and Engineering student from Worabe in the Central Ethiopia Region of Ethiopia. He recently completed the Full Stack Web Development program at Evangadi Tech, where he gained hands-on experience building modern web applications using React, Node.js, Express, PostgreSQL, MySQL, and AI technologies.",
+      "Kalid Abdulkerim is a Full Stack Web Developer and a fourth-year Computer Science and Engineering student from Worabe in the Central Ethiopia Region of Ethiopia. He recently completed the Full Stack Web Development program at Evangadi Tech, where he gained hands-on experience building modern web applications using React, Node.js, Express, PostgreSQL, MySQL, and AI technologies.",
   },
 
   {
@@ -266,7 +266,7 @@ export const KNOWLEDGE_BASE = [
     id: "faq-university",
     category: "faq",
     content:
-      "Yes. Kalid Abdulkerim is currently a third-year Computer Science and Engineering student at Adama Science and Technology University (ASTU). While studying, he also completed the Evangadi Full Stack Web Development Bootcamp and continues to build real-world software projects.",
+      "Yes. Kalid Abdulkerim is currently a fourth-year Computer Science and Engineering student at Adama Science and Technology University (ASTU). While studying, he also completed the Evangadi Full Stack Web Development Bootcamp and continues to build real-world software projects.",
   },
   {
     id: "faq-where-is-khalid-from",
@@ -278,6 +278,6 @@ export const KNOWLEDGE_BASE = [
     id: "faq-academic-background",
     category: "faq",
     content:
-      "Question: What is Kalid's academic background? Answer: Kalid is a third-year Computer Science and Engineering student at Adama Science and Technology University (ASTU). In addition to his university education, he completed the Full Stack Web Development program at Evangadi Tech, where he gained practical experience building modern web applications and AI-powered systems.",
+      "Question: What is Kalid's academic background? Answer: Kalid is a fourth-year Computer Science and Engineering student at Adama Science and Technology University (ASTU). In addition to his university education, he completed the Full Stack Web Development program at Evangadi Tech, where he gained practical experience building modern web applications and AI-powered systems.",
   },
 ];
